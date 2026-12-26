@@ -7,6 +7,8 @@
 #include "tinyusb.h"
 #include "tusb_cdc_acm.h"
 #include "esp_log.h"
+#include "freertos/FreeRTOS.h"
+#include "freertos/task.h"
 
 static const char *TAG = "USB_CDC";
 static bool s_cdc_ready = false;
@@ -74,6 +76,9 @@ bool usb_cdc_ready(void)
  * @param[in] data Pointer to the data buffer to send.
  * @param[in] len  Number of bytes to send from the data buffer.
  * @return Number of bytes successfully queued for transmission.
+ * @note The transmit FIFO is often smaller than the free space that a frame needs, so this waits until the host
+ *       has read enough. Otherwise only the beginning of a frame is sent, and the stream is damaged.
+ *       It returns less than len only when the host closes the port. Meanwhile, new frames wait in the ring buffer.
  */
 size_t usb_cdc_write(const uint8_t *data, size_t len)
 {
@@ -82,8 +87,15 @@ size_t usb_cdc_write(const uint8_t *data, size_t len)
     }
     
     // Use TinyUSB CDC ACM write function
-    size_t queued = tinyusb_cdcacm_write_queue(TINYUSB_CDC_ACM_0, data, len);
-    tinyusb_cdcacm_write_flush(TINYUSB_CDC_ACM_0, 0);  // 바로 전송    
+    size_t queued = 0;
+    while (queued < len && usb_cdc_ready()) {
+        size_t part = tinyusb_cdcacm_write_queue(TINYUSB_CDC_ACM_0, data + queued, len - queued);
+        tinyusb_cdcacm_write_flush(TINYUSB_CDC_ACM_0, 0);  // 바로 전송
+        queued += part;
+        if (part == 0) {
+            vTaskDelay(1);  // FIFO is full
+        }
+    }
     return queued;
 }
 

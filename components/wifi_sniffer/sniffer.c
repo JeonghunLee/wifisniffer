@@ -140,7 +140,7 @@ static void streamer_task(void *arg)
       offset += sh.len;
       
       size_t written = usb_cdc_write(tx_buf, offset);
-      if (written > 0) {
+      if (written == offset) {
         packets_sent++;
         if (packets_sent % 100 == 0) {
           uint16_t rb_size = ring_buf_size(g_rb);
