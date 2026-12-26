@@ -154,5 +154,6 @@ Discussion TEST 와 각 새로 나온 Github 기능 및 기본 Template 확인
 
 <br/>
 
+## License
 
-
+Copyright © 2025-2026 Jeonghun Lee. This project is licensed under the [GNU General Public License v3.0](LICENSE) (`GPL-3.0-only`).
