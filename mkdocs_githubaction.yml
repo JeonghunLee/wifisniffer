@@ -25,6 +25,7 @@ nav:
   - Setup sphinx/doxygen:      
       - Setup Read the Docs: sphinx_readthedocs.md  
   - API Reference (Doxygen): api_mkdocs_doxygen.md
+  - License: license.md
   - Go To Main GitHub Page: https://jeonghunlee.github.io/project_esp_series.html#wifi-sniffer-esp32-s3  
   
 
@@ -106,5 +107,5 @@ extra:
 
 
 copyright: >
-  © 2025 Jeonghun Lee.
+  © 2025-2026 Jeonghun Lee.
   Licensed under the <a href="https://github.com/JeonghunLee/wifisniffer/blob/main/LICENSE">Apache License 2.0</a>.

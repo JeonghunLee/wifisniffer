@@ -13,6 +13,7 @@ WiFi Sniffer Documentation
 
    board
    command
+   license
 
 .. toctree::
    :maxdepth: 1
