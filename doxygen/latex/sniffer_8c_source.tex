@@ -3,6 +3,7 @@
 \mbox{\hyperlink{sniffer_8c}{Go to the documentation of this file.}}
 \begin{DoxyCode}{0}
 \DoxyCodeLine{\Hypertarget{sniffer_8c_source_l00001}00001\ }
+\DoxyCodeLine{\Hypertarget{sniffer_8c_source_l00005}00005\ }
 \DoxyCodeLine{\Hypertarget{sniffer_8c_source_l00006}00006\ \textcolor{preprocessor}{\#include\ <string.h>}}
 \DoxyCodeLine{\Hypertarget{sniffer_8c_source_l00007}00007\ \textcolor{preprocessor}{\#include\ <sys/time.h>}}
 \DoxyCodeLine{\Hypertarget{sniffer_8c_source_l00008}00008\ \textcolor{preprocessor}{\#include\ "{}esp\_wifi.h"{}}}
@@ -23,7 +24,7 @@
 \DoxyCodeLine{\Hypertarget{sniffer_8c_source_l00023}00023\ }
 \DoxyCodeLine{\Hypertarget{sniffer_8c_source_l00024}00024\ \textcolor{keyword}{static}\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}\ *TAG\ =\ \textcolor{stringliteral}{"{}SNIF"{}};}
 \DoxyCodeLine{\Hypertarget{sniffer_8c_source_l00025}00025\ }
-\DoxyCodeLine{\Hypertarget{sniffer_8c_source_l00026}00026\ \textcolor{keyword}{static}\ \mbox{\hyperlink{structring__buf}{ring\_buf\_t}}\ *g\_rb\ =\ NULL;}
+\DoxyCodeLine{\Hypertarget{sniffer_8c_source_l00026}00026\ \textcolor{keyword}{static}\ ring\_buf\_t\ *g\_rb\ =\ NULL;}
 \DoxyCodeLine{\Hypertarget{sniffer_8c_source_l00027}00027\ \textcolor{keyword}{static}\ uint32\_t\ captured\_count\ =\ 0;}
 \DoxyCodeLine{\Hypertarget{sniffer_8c_source_l00028}00028\ \textcolor{keyword}{static}\ uint32\_t\ dropped\_count\ =\ 0;}
 \DoxyCodeLine{\Hypertarget{sniffer_8c_source_l00029}00029\ }
@@ -131,7 +132,7 @@
 \DoxyCodeLine{\Hypertarget{sniffer_8c_source_l00140}00140\ \ \ \ \ \ \ offset\ +=\ sh.len;}
 \DoxyCodeLine{\Hypertarget{sniffer_8c_source_l00141}00141\ \ \ \ \ \ \ }
 \DoxyCodeLine{\Hypertarget{sniffer_8c_source_l00142}00142\ \ \ \ \ \ \ \textcolor{keywordtype}{size\_t}\ written\ =\ \mbox{\hyperlink{usb__cdc_8c_a667914e3820578cb214c3051b16a2d2c}{usb\_cdc\_write}}(tx\_buf,\ offset);}
-\DoxyCodeLine{\Hypertarget{sniffer_8c_source_l00143}00143\ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (written\ >\ 0)\ \{}
+\DoxyCodeLine{\Hypertarget{sniffer_8c_source_l00143}00143\ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (written\ ==\ offset)\ \{}
 \DoxyCodeLine{\Hypertarget{sniffer_8c_source_l00144}00144\ \ \ \ \ \ \ \ \ packets\_sent++;}
 \DoxyCodeLine{\Hypertarget{sniffer_8c_source_l00145}00145\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (packets\_sent\ \%\ 100\ ==\ 0)\ \{}
 \DoxyCodeLine{\Hypertarget{sniffer_8c_source_l00146}00146\ \ \ \ \ \ \ \ \ \ \ uint16\_t\ rb\_size\ =\ \mbox{\hyperlink{ring__buf_8c_ab94ddb9b9132e515bb238f5ecf142390}{ring\_buf\_size}}(g\_rb);}

@@ -1,21 +1,21 @@
 <map id="components/wifi_sniffer/wifi.c" name="components/wifi_sniffer/wifi.c">
-<area shape="rect" id="Node000001" title="Minimal Wi&#45;Fi configuration manager backing the sniffer console commands." alt="" coords="128,5,305,45"/>
-<area shape="rect" id="Node000002" href="$wifi_8h_source.html" title=" " alt="" coords="53,93,111,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="186,48,115,89,112,84,183,43"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="5,167,92,192"/>
-<area shape="poly" id="edge6_Node000001_Node000004" title=" " alt="" coords="129,41,81,61,60,76,43,95,37,108,36,123,41,153,36,154,30,123,32,107,38,92,56,72,78,56,127,36"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="135,93,205,119"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="208,47,186,83,182,80,203,44"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="230,93,297,119"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="230,44,252,80,247,83,226,47"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="321,93,405,119"/>
-<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="253,43,331,84,328,89,251,48"/>
-<area shape="rect" id="Node000008" href="$sniffer_8h_source.html" title=" " alt="" coords="430,93,505,119"/>
-<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="277,43,418,87,417,92,276,48"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="221,167,303,192"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="112,116,221,159,219,164,110,121"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="79,120,62,155,57,153,74,118"/>
-<area shape="poly" id="edge10_Node000008_Node000003" title=" " alt="" coords="435,121,309,165,307,160,433,116"/>
-<area shape="rect" id="Node000009" title=" " alt="" coords="432,167,503,192"/>
-<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="470,119,470,153,465,153,465,119"/>
+<area shape="rect" id="Node000001" title="Minimal Wi&#45;Fi configuration manager backing the sniffer console commands." alt="" coords="126,5,302,50"/>
+<area shape="rect" id="Node000002" href="$wifi_8h_source.html" title=" " alt="" coords="52,98,109,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="177,53,116,92,113,88,180,49"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,174,92,201"/>
+<area shape="poly" id="edge6_Node000001_Node000004" title=" " alt="" coords="124,45,79,66,59,81,43,99,37,113,35,128,40,160,35,159,30,128,32,112,38,97,56,77,77,61,127,41"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="133,98,204,126"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="204,49,185,86,181,83,200,52"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="228,98,293,126"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="227,48,248,85,243,84,225,53"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="318,98,401,126"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="253,48,325,90,320,90,252,53"/>
+<area shape="rect" id="Node000008" href="$sniffer_8h_source.html" title=" " alt="" coords="425,98,498,126"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="280,48,413,93,408,94,279,53"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="219,174,299,201"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="110,122,216,166,211,169,109,128"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="77,125,62,161,58,158,73,128"/>
+<area shape="poly" id="edge10_Node000008_Node000003" title=" " alt="" coords="428,126,310,171,309,165,423,127"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="427,174,497,201"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="464,124,464,160,460,156,460,128"/>
 </map>

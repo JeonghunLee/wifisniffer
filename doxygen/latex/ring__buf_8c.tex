@@ -27,21 +27,21 @@ struct \mbox{\hyperlink{structring__buf}{ring\+\_\+buf}}
 \doxysubsubsection*{Functions}
 \begin{DoxyCompactItemize}
 \item 
-esp\+\_\+err\+\_\+t \mbox{\hyperlink{ring__buf_8c_a353604a4161df830bf57a1ffdc444f77}{ring\+\_\+buf\+\_\+create}} (\mbox{\hyperlink{structring__buf}{ring\+\_\+buf\+\_\+t}} \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}out, uint32\+\_\+t cap, uint32\+\_\+t slot\+\_\+size, bool try\+\_\+psram)
+esp\+\_\+err\+\_\+t \mbox{\hyperlink{ring__buf_8c_a353604a4161df830bf57a1ffdc444f77}{ring\+\_\+buf\+\_\+create}} (ring\+\_\+buf\+\_\+t \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}out, uint32\+\_\+t cap, uint32\+\_\+t slot\+\_\+size, bool try\+\_\+psram)
 \item 
-void \mbox{\hyperlink{ring__buf_8c_ad843a3a17e2c9ca41f5eacfd0c523c54}{ring\+\_\+buf\+\_\+destroy}} (\mbox{\hyperlink{structring__buf}{ring\+\_\+buf\+\_\+t}} \texorpdfstring{$\ast$}{*}rb)
+void \mbox{\hyperlink{ring__buf_8c_ad843a3a17e2c9ca41f5eacfd0c523c54}{ring\+\_\+buf\+\_\+destroy}} (ring\+\_\+buf\+\_\+t \texorpdfstring{$\ast$}{*}rb)
 \begin{DoxyCompactList}\small\item\em Destroy a ring buffer instance and free its resources. \end{DoxyCompactList}\item 
-bool \mbox{\hyperlink{ring__buf_8c_a9cd2d306710b8fd1f3f78f068ff411dd}{ring\+\_\+buf\+\_\+push}} (\mbox{\hyperlink{structring__buf}{ring\+\_\+buf\+\_\+t}} \texorpdfstring{$\ast$}{*}rb, const \mbox{\hyperlink{structring__slot__hdr__t}{ring\+\_\+slot\+\_\+hdr\+\_\+t}} \texorpdfstring{$\ast$}{*}hdr, const uint8\+\_\+t \texorpdfstring{$\ast$}{*}payload)
+bool \mbox{\hyperlink{ring__buf_8c_a9cd2d306710b8fd1f3f78f068ff411dd}{ring\+\_\+buf\+\_\+push}} (ring\+\_\+buf\+\_\+t \texorpdfstring{$\ast$}{*}rb, const \mbox{\hyperlink{structring__slot__hdr__t}{ring\+\_\+slot\+\_\+hdr\+\_\+t}} \texorpdfstring{$\ast$}{*}hdr, const uint8\+\_\+t \texorpdfstring{$\ast$}{*}payload)
 \begin{DoxyCompactList}\small\item\em Push a payload into the next free slot. \end{DoxyCompactList}\item 
-bool \mbox{\hyperlink{ring__buf_8c_a2a3250aca112d5e89b21931945374e9d}{ring\+\_\+buf\+\_\+pop}} (\mbox{\hyperlink{structring__buf}{ring\+\_\+buf\+\_\+t}} \texorpdfstring{$\ast$}{*}rb, \mbox{\hyperlink{structring__slot__hdr__t}{ring\+\_\+slot\+\_\+hdr\+\_\+t}} \texorpdfstring{$\ast$}{*}hdr, uint8\+\_\+t \texorpdfstring{$\ast$}{*}payload)
+bool \mbox{\hyperlink{ring__buf_8c_a2a3250aca112d5e89b21931945374e9d}{ring\+\_\+buf\+\_\+pop}} (ring\+\_\+buf\+\_\+t \texorpdfstring{$\ast$}{*}rb, \mbox{\hyperlink{structring__slot__hdr__t}{ring\+\_\+slot\+\_\+hdr\+\_\+t}} \texorpdfstring{$\ast$}{*}hdr, uint8\+\_\+t \texorpdfstring{$\ast$}{*}payload)
 \begin{DoxyCompactList}\small\item\em Pop the oldest slot into the supplied buffers. \end{DoxyCompactList}\item 
-uint32\+\_\+t \mbox{\hyperlink{ring__buf_8c_ab94ddb9b9132e515bb238f5ecf142390}{ring\+\_\+buf\+\_\+size}} (const \mbox{\hyperlink{structring__buf}{ring\+\_\+buf\+\_\+t}} \texorpdfstring{$\ast$}{*}rb)
+uint32\+\_\+t \mbox{\hyperlink{ring__buf_8c_ab94ddb9b9132e515bb238f5ecf142390}{ring\+\_\+buf\+\_\+size}} (const ring\+\_\+buf\+\_\+t \texorpdfstring{$\ast$}{*}rb)
 \begin{DoxyCompactList}\small\item\em Get the current number of occupied slots in the ring buffer. \end{DoxyCompactList}\item 
-uint32\+\_\+t \mbox{\hyperlink{ring__buf_8c_ad6404e293895d958da7da1fc4ea1b071}{ring\+\_\+buf\+\_\+cap}} (const \mbox{\hyperlink{structring__buf}{ring\+\_\+buf\+\_\+t}} \texorpdfstring{$\ast$}{*}rb)
+uint32\+\_\+t \mbox{\hyperlink{ring__buf_8c_ad6404e293895d958da7da1fc4ea1b071}{ring\+\_\+buf\+\_\+cap}} (const ring\+\_\+buf\+\_\+t \texorpdfstring{$\ast$}{*}rb)
 \begin{DoxyCompactList}\small\item\em Get the total capacity of the ring buffer. \end{DoxyCompactList}\item 
-uint32\+\_\+t \mbox{\hyperlink{ring__buf_8c_ae90410ce05cf9ff498ebeb016d117c77}{ring\+\_\+buf\+\_\+free}} (const \mbox{\hyperlink{structring__buf}{ring\+\_\+buf\+\_\+t}} \texorpdfstring{$\ast$}{*}rb)
+uint32\+\_\+t \mbox{\hyperlink{ring__buf_8c_ae90410ce05cf9ff498ebeb016d117c77}{ring\+\_\+buf\+\_\+free}} (const ring\+\_\+buf\+\_\+t \texorpdfstring{$\ast$}{*}rb)
 \begin{DoxyCompactList}\small\item\em Get the number of free slots remaining in the ring buffer. \end{DoxyCompactList}\item 
-void \mbox{\hyperlink{ring__buf_8c_aefee112a250e3d0a618e357e1061a9fd}{ring\+\_\+buf\+\_\+reset}} (\mbox{\hyperlink{structring__buf}{ring\+\_\+buf\+\_\+t}} \texorpdfstring{$\ast$}{*}rb)
+void \mbox{\hyperlink{ring__buf_8c_aefee112a250e3d0a618e357e1061a9fd}{ring\+\_\+buf\+\_\+reset}} (ring\+\_\+buf\+\_\+t \texorpdfstring{$\ast$}{*}rb)
 \begin{DoxyCompactList}\small\item\em Reset head/tail indices to empty the buffer. \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
@@ -54,12 +54,14 @@ Definition in file \mbox{\hyperlink{ring__buf_8c_source}{ring\+\_\+buf.\+c}}.
 
 
 
+\label{doc-func-members}
+\Hypertarget{ring__buf_8c_doc-func-members}
 \doxysubsection{Function Documentation}
-\Hypertarget{ring__buf_8c_ad6404e293895d958da7da1fc4ea1b071}\label{ring__buf_8c_ad6404e293895d958da7da1fc4ea1b071} 
-\index{ring\_buf.c@{ring\_buf.c}!ring\_buf\_cap@{ring\_buf\_cap}}
+\Hypertarget{ring__buf_8c_ad6404e293895d958da7da1fc4ea1b071}\index{ring\_buf.c@{ring\_buf.c}!ring\_buf\_cap@{ring\_buf\_cap}}
 \index{ring\_buf\_cap@{ring\_buf\_cap}!ring\_buf.c@{ring\_buf.c}}
 \doxysubsubsection{\texorpdfstring{ring\_buf\_cap()}{ring\_buf\_cap()}}
-{\footnotesize\ttfamily uint32\+\_\+t ring\+\_\+buf\+\_\+cap (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{structring__buf}{ring\+\_\+buf\+\_\+t}} \texorpdfstring{$\ast$}{*}}]{rb }\end{DoxyParamCaption})}
+{\footnotesize\ttfamily \label{ring__buf_8c_ad6404e293895d958da7da1fc4ea1b071} 
+uint32\+\_\+t ring\+\_\+buf\+\_\+cap (\begin{DoxyParamCaption}\item[{const ring\+\_\+buf\+\_\+t \texorpdfstring{$\ast$}{*}}]{rb}{}\end{DoxyParamCaption})}
 
 
 
@@ -67,7 +69,7 @@ Get the total capacity of the ring buffer.
 
 
 \begin{DoxyParams}[1]{Parameters}
-\mbox{\texttt{ in}}  & {\em rb} & Ring buffer handle. \\
+\mbox{\texttt{in}}  & {\em rb} & Ring buffer handle. \\
 \hline
 \end{DoxyParams}
 \begin{DoxyReturn}{Returns}
@@ -89,14 +91,14 @@ Here is the caller graph for this function\+:
 \begin{figure}[H]
 \begin{center}
 \leavevmode
-\includegraphics[width=299pt]{ring__buf_8c_ad6404e293895d958da7da1fc4ea1b071_icgraph}
+\includegraphics[width=298pt]{ring__buf_8c_ad6404e293895d958da7da1fc4ea1b071_icgraph}
 \end{center}
 \end{figure}
-\Hypertarget{ring__buf_8c_a353604a4161df830bf57a1ffdc444f77}\label{ring__buf_8c_a353604a4161df830bf57a1ffdc444f77} 
-\index{ring\_buf.c@{ring\_buf.c}!ring\_buf\_create@{ring\_buf\_create}}
+\Hypertarget{ring__buf_8c_a353604a4161df830bf57a1ffdc444f77}\index{ring\_buf.c@{ring\_buf.c}!ring\_buf\_create@{ring\_buf\_create}}
 \index{ring\_buf\_create@{ring\_buf\_create}!ring\_buf.c@{ring\_buf.c}}
 \doxysubsubsection{\texorpdfstring{ring\_buf\_create()}{ring\_buf\_create()}}
-{\footnotesize\ttfamily esp\+\_\+err\+\_\+t ring\+\_\+buf\+\_\+create (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structring__buf}{ring\+\_\+buf\+\_\+t}} \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}}]{out,  }\item[{uint32\+\_\+t}]{cap,  }\item[{uint32\+\_\+t}]{slot\+\_\+size,  }\item[{bool}]{try\+\_\+psram }\end{DoxyParamCaption})}
+{\footnotesize\ttfamily \label{ring__buf_8c_a353604a4161df830bf57a1ffdc444f77} 
+esp\+\_\+err\+\_\+t ring\+\_\+buf\+\_\+create (\begin{DoxyParamCaption}\item[{ring\+\_\+buf\+\_\+t \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}}]{out}{, }\item[{uint32\+\_\+t}]{cap}{, }\item[{uint32\+\_\+t}]{slot\+\_\+size}{, }\item[{bool}]{try\+\_\+psram}{}\end{DoxyParamCaption})}
 
 
 
@@ -108,7 +110,7 @@ Definition at line \mbox{\hyperlink{ring__buf_8c_source_l00033}{33}} of file \mb
 \DoxyCodeLine{00035\ \ \ \textcolor{keywordflow}{if}\ (!out\ ||\ !cap\ ||\ !slot\_size)\ }
 \DoxyCodeLine{00036\ \ \ \ \ \textcolor{keywordflow}{return}\ ESP\_ERR\_INVALID\_ARG;}
 \DoxyCodeLine{00037\ \ \ }
-\DoxyCodeLine{00038\ \ \ \mbox{\hyperlink{structring__buf}{ring\_buf\_t}}\ *rb\ =\ heap\_caps\_malloc(\textcolor{keyword}{sizeof}(*rb),\ MALLOC\_CAP\_8BIT);}
+\DoxyCodeLine{00038\ \ \ ring\_buf\_t\ *rb\ =\ heap\_caps\_malloc(\textcolor{keyword}{sizeof}(*rb),\ MALLOC\_CAP\_8BIT);}
 \DoxyCodeLine{00039\ \ \ }
 \DoxyCodeLine{00040\ \ \ \textcolor{keywordflow}{if}\ (!rb)\ }
 \DoxyCodeLine{00041\ \ \ \ \ \textcolor{keywordflow}{return}\ ESP\_ERR\_NO\_MEM;}
@@ -138,11 +140,11 @@ Definition at line \mbox{\hyperlink{ring__buf_8c_source_l00033}{33}} of file \mb
 \DoxyCodeLine{00065\ \}}
 
 \end{DoxyCode}
-\Hypertarget{ring__buf_8c_ad843a3a17e2c9ca41f5eacfd0c523c54}\label{ring__buf_8c_ad843a3a17e2c9ca41f5eacfd0c523c54} 
-\index{ring\_buf.c@{ring\_buf.c}!ring\_buf\_destroy@{ring\_buf\_destroy}}
+\Hypertarget{ring__buf_8c_ad843a3a17e2c9ca41f5eacfd0c523c54}\index{ring\_buf.c@{ring\_buf.c}!ring\_buf\_destroy@{ring\_buf\_destroy}}
 \index{ring\_buf\_destroy@{ring\_buf\_destroy}!ring\_buf.c@{ring\_buf.c}}
 \doxysubsubsection{\texorpdfstring{ring\_buf\_destroy()}{ring\_buf\_destroy()}}
-{\footnotesize\ttfamily void ring\+\_\+buf\+\_\+destroy (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structring__buf}{ring\+\_\+buf\+\_\+t}} \texorpdfstring{$\ast$}{*}}]{rb }\end{DoxyParamCaption})}
+{\footnotesize\ttfamily \label{ring__buf_8c_ad843a3a17e2c9ca41f5eacfd0c523c54} 
+void ring\+\_\+buf\+\_\+destroy (\begin{DoxyParamCaption}\item[{ring\+\_\+buf\+\_\+t \texorpdfstring{$\ast$}{*}}]{rb}{}\end{DoxyParamCaption})}
 
 
 
@@ -150,7 +152,7 @@ Destroy a ring buffer instance and free its resources.
 
 
 \begin{DoxyParams}[1]{Parameters}
-\mbox{\texttt{ in}}  & {\em rb} & Ring buffer handle to destroy. \\
+\mbox{\texttt{in}}  & {\em rb} & Ring buffer handle to destroy. \\
 \hline
 \end{DoxyParams}
 
@@ -167,11 +169,11 @@ Definition at line \mbox{\hyperlink{ring__buf_8c_source_l00072}{72}} of file \mb
 \DoxyCodeLine{00078\ \}}
 
 \end{DoxyCode}
-\Hypertarget{ring__buf_8c_ae90410ce05cf9ff498ebeb016d117c77}\label{ring__buf_8c_ae90410ce05cf9ff498ebeb016d117c77} 
-\index{ring\_buf.c@{ring\_buf.c}!ring\_buf\_free@{ring\_buf\_free}}
+\Hypertarget{ring__buf_8c_ae90410ce05cf9ff498ebeb016d117c77}\index{ring\_buf.c@{ring\_buf.c}!ring\_buf\_free@{ring\_buf\_free}}
 \index{ring\_buf\_free@{ring\_buf\_free}!ring\_buf.c@{ring\_buf.c}}
 \doxysubsubsection{\texorpdfstring{ring\_buf\_free()}{ring\_buf\_free()}}
-{\footnotesize\ttfamily uint32\+\_\+t ring\+\_\+buf\+\_\+free (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{structring__buf}{ring\+\_\+buf\+\_\+t}} \texorpdfstring{$\ast$}{*}}]{rb }\end{DoxyParamCaption})}
+{\footnotesize\ttfamily \label{ring__buf_8c_ae90410ce05cf9ff498ebeb016d117c77} 
+uint32\+\_\+t ring\+\_\+buf\+\_\+free (\begin{DoxyParamCaption}\item[{const ring\+\_\+buf\+\_\+t \texorpdfstring{$\ast$}{*}}]{rb}{}\end{DoxyParamCaption})}
 
 
 
@@ -179,7 +181,7 @@ Get the number of free slots remaining in the ring buffer.
 
 
 \begin{DoxyParams}[1]{Parameters}
-\mbox{\texttt{ in}}  & {\em rb} & Ring buffer handle. \\
+\mbox{\texttt{in}}  & {\em rb} & Ring buffer handle. \\
 \hline
 \end{DoxyParams}
 \begin{DoxyReturn}{Returns}
@@ -202,7 +204,7 @@ Here is the call graph for this function\+:
 \begin{figure}[H]
 \begin{center}
 \leavevmode
-\includegraphics[width=278pt]{ring__buf_8c_ae90410ce05cf9ff498ebeb016d117c77_cgraph}
+\includegraphics[width=277pt]{ring__buf_8c_ae90410ce05cf9ff498ebeb016d117c77_cgraph}
 \end{center}
 \end{figure}
 Here is the caller graph for this function\+:
@@ -210,14 +212,14 @@ Here is the caller graph for this function\+:
 \begin{figure}[H]
 \begin{center}
 \leavevmode
-\includegraphics[width=301pt]{ring__buf_8c_ae90410ce05cf9ff498ebeb016d117c77_icgraph}
+\includegraphics[width=300pt]{ring__buf_8c_ae90410ce05cf9ff498ebeb016d117c77_icgraph}
 \end{center}
 \end{figure}
-\Hypertarget{ring__buf_8c_a2a3250aca112d5e89b21931945374e9d}\label{ring__buf_8c_a2a3250aca112d5e89b21931945374e9d} 
-\index{ring\_buf.c@{ring\_buf.c}!ring\_buf\_pop@{ring\_buf\_pop}}
+\Hypertarget{ring__buf_8c_a2a3250aca112d5e89b21931945374e9d}\index{ring\_buf.c@{ring\_buf.c}!ring\_buf\_pop@{ring\_buf\_pop}}
 \index{ring\_buf\_pop@{ring\_buf\_pop}!ring\_buf.c@{ring\_buf.c}}
 \doxysubsubsection{\texorpdfstring{ring\_buf\_pop()}{ring\_buf\_pop()}}
-{\footnotesize\ttfamily bool ring\+\_\+buf\+\_\+pop (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structring__buf}{ring\+\_\+buf\+\_\+t}} \texorpdfstring{$\ast$}{*}}]{rb,  }\item[{\mbox{\hyperlink{structring__slot__hdr__t}{ring\+\_\+slot\+\_\+hdr\+\_\+t}} \texorpdfstring{$\ast$}{*}}]{hdr,  }\item[{uint8\+\_\+t \texorpdfstring{$\ast$}{*}}]{payload }\end{DoxyParamCaption})}
+{\footnotesize\ttfamily \label{ring__buf_8c_a2a3250aca112d5e89b21931945374e9d} 
+bool ring\+\_\+buf\+\_\+pop (\begin{DoxyParamCaption}\item[{ring\+\_\+buf\+\_\+t \texorpdfstring{$\ast$}{*}}]{rb}{, }\item[{\mbox{\hyperlink{structring__slot__hdr__t}{ring\+\_\+slot\+\_\+hdr\+\_\+t}} \texorpdfstring{$\ast$}{*}}]{hdr}{, }\item[{uint8\+\_\+t \texorpdfstring{$\ast$}{*}}]{payload}{}\end{DoxyParamCaption})}
 
 
 
@@ -226,11 +228,11 @@ Pop the oldest slot into the supplied buffers.
 Waits up to 1 ms while acquiring the internal mutex. ~\newline
  
 \begin{DoxyParams}[1]{Parameters}
-\mbox{\texttt{ in}}  & {\em rb} & Ring buffer handle. \\
+\mbox{\texttt{in}}  & {\em rb} & Ring buffer handle. \\
 \hline
-\mbox{\texttt{ out}}  & {\em hdr} & Location to receive the slot header metadata. \\
+\mbox{\texttt{out}}  & {\em hdr} & Location to receive the slot header metadata. \\
 \hline
-\mbox{\texttt{ out}}  & {\em payload} & Location to receive the payload data. \\
+\mbox{\texttt{out}}  & {\em payload} & Location to receive the payload data. \\
 \hline
 \end{DoxyParams}
 
@@ -257,11 +259,11 @@ Definition at line \mbox{\hyperlink{ring__buf_8c_source_l00114}{114}} of file \m
 \DoxyCodeLine{00130\ \}}
 
 \end{DoxyCode}
-\Hypertarget{ring__buf_8c_a9cd2d306710b8fd1f3f78f068ff411dd}\label{ring__buf_8c_a9cd2d306710b8fd1f3f78f068ff411dd} 
-\index{ring\_buf.c@{ring\_buf.c}!ring\_buf\_push@{ring\_buf\_push}}
+\Hypertarget{ring__buf_8c_a9cd2d306710b8fd1f3f78f068ff411dd}\index{ring\_buf.c@{ring\_buf.c}!ring\_buf\_push@{ring\_buf\_push}}
 \index{ring\_buf\_push@{ring\_buf\_push}!ring\_buf.c@{ring\_buf.c}}
 \doxysubsubsection{\texorpdfstring{ring\_buf\_push()}{ring\_buf\_push()}}
-{\footnotesize\ttfamily bool ring\+\_\+buf\+\_\+push (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structring__buf}{ring\+\_\+buf\+\_\+t}} \texorpdfstring{$\ast$}{*}}]{rb,  }\item[{const \mbox{\hyperlink{structring__slot__hdr__t}{ring\+\_\+slot\+\_\+hdr\+\_\+t}} \texorpdfstring{$\ast$}{*}}]{hdr,  }\item[{const uint8\+\_\+t \texorpdfstring{$\ast$}{*}}]{payload }\end{DoxyParamCaption})}
+{\footnotesize\ttfamily \label{ring__buf_8c_a9cd2d306710b8fd1f3f78f068ff411dd} 
+bool ring\+\_\+buf\+\_\+push (\begin{DoxyParamCaption}\item[{ring\+\_\+buf\+\_\+t \texorpdfstring{$\ast$}{*}}]{rb}{, }\item[{const \mbox{\hyperlink{structring__slot__hdr__t}{ring\+\_\+slot\+\_\+hdr\+\_\+t}} \texorpdfstring{$\ast$}{*}}]{hdr}{, }\item[{const uint8\+\_\+t \texorpdfstring{$\ast$}{*}}]{payload}{}\end{DoxyParamCaption})}
 
 
 
@@ -269,11 +271,11 @@ Push a payload into the next free slot.
 
 Operates non-\/blocking and returns false when the buffer is full so callers can track drops. 
 \begin{DoxyParams}[1]{Parameters}
-\mbox{\texttt{ in}}  & {\em rb} & Ring buffer handle. \\
+\mbox{\texttt{in}}  & {\em rb} & Ring buffer handle. \\
 \hline
-\mbox{\texttt{ in}}  & {\em hdr} & Pointer to the slot header metadata. \\
+\mbox{\texttt{in}}  & {\em hdr} & Pointer to the slot header metadata. \\
 \hline
-\mbox{\texttt{ in}}  & {\em payload} & Pointer to the payload data to store. \\
+\mbox{\texttt{in}}  & {\em payload} & Pointer to the payload data to store. \\
 \hline
 \end{DoxyParams}
 
@@ -301,11 +303,11 @@ Definition at line \mbox{\hyperlink{ring__buf_8c_source_l00087}{87}} of file \mb
 \DoxyCodeLine{00104\ \}}
 
 \end{DoxyCode}
-\Hypertarget{ring__buf_8c_aefee112a250e3d0a618e357e1061a9fd}\label{ring__buf_8c_aefee112a250e3d0a618e357e1061a9fd} 
-\index{ring\_buf.c@{ring\_buf.c}!ring\_buf\_reset@{ring\_buf\_reset}}
+\Hypertarget{ring__buf_8c_aefee112a250e3d0a618e357e1061a9fd}\index{ring\_buf.c@{ring\_buf.c}!ring\_buf\_reset@{ring\_buf\_reset}}
 \index{ring\_buf\_reset@{ring\_buf\_reset}!ring\_buf.c@{ring\_buf.c}}
 \doxysubsubsection{\texorpdfstring{ring\_buf\_reset()}{ring\_buf\_reset()}}
-{\footnotesize\ttfamily void ring\+\_\+buf\+\_\+reset (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structring__buf}{ring\+\_\+buf\+\_\+t}} \texorpdfstring{$\ast$}{*}}]{rb }\end{DoxyParamCaption})}
+{\footnotesize\ttfamily \label{ring__buf_8c_aefee112a250e3d0a618e357e1061a9fd} 
+void ring\+\_\+buf\+\_\+reset (\begin{DoxyParamCaption}\item[{ring\+\_\+buf\+\_\+t \texorpdfstring{$\ast$}{*}}]{rb}{}\end{DoxyParamCaption})}
 
 
 
@@ -313,7 +315,7 @@ Reset head/tail indices to empty the buffer.
 
 
 \begin{DoxyParams}[1]{Parameters}
-\mbox{\texttt{ in}}  & {\em rb} & Ring buffer handle. \\
+\mbox{\texttt{in}}  & {\em rb} & Ring buffer handle. \\
 \hline
 \end{DoxyParams}
 
@@ -343,11 +345,11 @@ Here is the caller graph for this function\+:
 \includegraphics[width=303pt]{ring__buf_8c_aefee112a250e3d0a618e357e1061a9fd_icgraph}
 \end{center}
 \end{figure}
-\Hypertarget{ring__buf_8c_ab94ddb9b9132e515bb238f5ecf142390}\label{ring__buf_8c_ab94ddb9b9132e515bb238f5ecf142390} 
-\index{ring\_buf.c@{ring\_buf.c}!ring\_buf\_size@{ring\_buf\_size}}
+\Hypertarget{ring__buf_8c_ab94ddb9b9132e515bb238f5ecf142390}\index{ring\_buf.c@{ring\_buf.c}!ring\_buf\_size@{ring\_buf\_size}}
 \index{ring\_buf\_size@{ring\_buf\_size}!ring\_buf.c@{ring\_buf.c}}
 \doxysubsubsection{\texorpdfstring{ring\_buf\_size()}{ring\_buf\_size()}}
-{\footnotesize\ttfamily uint32\+\_\+t ring\+\_\+buf\+\_\+size (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{structring__buf}{ring\+\_\+buf\+\_\+t}} \texorpdfstring{$\ast$}{*}}]{rb }\end{DoxyParamCaption})}
+{\footnotesize\ttfamily \label{ring__buf_8c_ab94ddb9b9132e515bb238f5ecf142390} 
+uint32\+\_\+t ring\+\_\+buf\+\_\+size (\begin{DoxyParamCaption}\item[{const ring\+\_\+buf\+\_\+t \texorpdfstring{$\ast$}{*}}]{rb}{}\end{DoxyParamCaption})}
 
 
 
@@ -355,7 +357,7 @@ Get the current number of occupied slots in the ring buffer.
 
 
 \begin{DoxyParams}[1]{Parameters}
-\mbox{\texttt{ in}}  & {\em rb} & Ring buffer handle. \\
+\mbox{\texttt{in}}  & {\em rb} & Ring buffer handle. \\
 \hline
 \end{DoxyParams}
 \begin{DoxyReturn}{Returns}

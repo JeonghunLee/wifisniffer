@@ -1,17 +1,17 @@
 <map id="main/main.c" name="main/main.c">
-<area shape="rect" id="Node000001" title="ESP&#45;IDF entry point that wires together USB, Wi&#45;Fi, and sniffer subsystems." alt="" coords="333,5,435,31"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,79,72,104"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="333,31,86,81,85,76,332,26"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="97,79,191,104"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="346,33,197,77,195,72,345,28"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="216,79,309,104"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="366,33,295,74,293,69,363,28"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="333,79,435,104"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="387,31,387,65,381,65,381,31"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="459,79,546,104"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="404,28,473,69,470,74,402,33"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="570,79,654,104"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="421,28,563,72,561,77,420,33"/>
-<area shape="rect" id="Node000008" href="$wifi__sniffer_8h_source.html" title=" " alt="" coords="679,79,783,104"/>
-<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="436,27,666,74,665,79,435,32"/>
+<area shape="rect" id="Node000001" title="ESP&#45;IDF entry point that wires together USB, Wi&#45;Fi, and sniffer subsystems." alt="" coords="328,5,430,33"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,81,71,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="328,33,87,83,85,78,327,27"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="95,81,189,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="340,33,200,79,198,73,334,34"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="213,81,306,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="360,33,294,75,292,70,355,34"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="329,81,430,109"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="381,32,381,67,377,64,377,35"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="454,81,540,109"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="401,31,466,73,461,73,400,36"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="564,81,648,109"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="420,31,554,76,549,76,419,36"/>
+<area shape="rect" id="Node000008" href="$wifi__sniffer_8h_source.html" title=" " alt="" coords="672,81,775,109"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="431,29,659,79,654,80,431,34"/>
 </map>

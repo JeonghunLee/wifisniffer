@@ -3,6 +3,7 @@
 \mbox{\hyperlink{ring__buf_8c}{Go to the documentation of this file.}}
 \begin{DoxyCode}{0}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00001}00001\ }
+\DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00005}00005\ }
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00006}00006\ \textcolor{preprocessor}{\#include\ "{}ring\_buf.h"{}}}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00007}00007\ \textcolor{preprocessor}{\#include\ <string.h>}}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00008}00008\ \textcolor{preprocessor}{\#include\ "{}freertos/FreeRTOS.h"{}}}
@@ -25,12 +26,12 @@
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00030}00030\ \ \ \textcolor{keywordflow}{return}\ (i+1U)\ \%\ cap;\ }
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00031}00031\ \}}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00032}00032\ }
-\DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00033}00033\ esp\_err\_t\ ring\_buf\_create(\mbox{\hyperlink{structring__buf}{ring\_buf\_t}}\ **out,\ uint32\_t\ cap,\ uint32\_t\ slot\_size,\ \textcolor{keywordtype}{bool}\ try\_psram)}
+\DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00033}00033\ esp\_err\_t\ ring\_buf\_create(ring\_buf\_t\ **out,\ uint32\_t\ cap,\ uint32\_t\ slot\_size,\ \textcolor{keywordtype}{bool}\ try\_psram)}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00034}00034\ \{}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00035}00035\ \ \ \textcolor{keywordflow}{if}\ (!out\ ||\ !cap\ ||\ !slot\_size)\ }
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00036}00036\ \ \ \ \ \textcolor{keywordflow}{return}\ ESP\_ERR\_INVALID\_ARG;}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00037}00037\ \ \ }
-\DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00038}00038\ \ \ \mbox{\hyperlink{structring__buf}{ring\_buf\_t}}\ *rb\ =\ heap\_caps\_malloc(\textcolor{keyword}{sizeof}(*rb),\ MALLOC\_CAP\_8BIT);}
+\DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00038}00038\ \ \ ring\_buf\_t\ *rb\ =\ heap\_caps\_malloc(\textcolor{keyword}{sizeof}(*rb),\ MALLOC\_CAP\_8BIT);}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00039}00039\ \ \ }
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00040}00040\ \ \ \textcolor{keywordflow}{if}\ (!rb)\ }
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00041}00041\ \ \ \ \ \textcolor{keywordflow}{return}\ ESP\_ERR\_NO\_MEM;}
@@ -59,7 +60,7 @@
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00064}00064\ \ \ \textcolor{keywordflow}{return}\ ESP\_OK;}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00065}00065\ \}}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00066}00066\ }
-\DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00072}\mbox{\hyperlink{ring__buf_8c_ad843a3a17e2c9ca41f5eacfd0c523c54}{00072}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{ring__buf_8c_ad843a3a17e2c9ca41f5eacfd0c523c54}{ring\_buf\_destroy}}(\mbox{\hyperlink{structring__buf}{ring\_buf\_t}}\ *rb)}
+\DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00072}\mbox{\hyperlink{ring__buf_8c_ad843a3a17e2c9ca41f5eacfd0c523c54}{00072}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{ring__buf_8c_ad843a3a17e2c9ca41f5eacfd0c523c54}{ring\_buf\_destroy}}(ring\_buf\_t\ *rb)}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00073}00073\ \{}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00074}00074\ \ \ \textcolor{keywordflow}{if}\ (!rb)\ \textcolor{keywordflow}{return};}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00075}00075\ \ \ \textcolor{keywordflow}{if}\ (rb-\/>slots)\ free(rb-\/>slots);}
@@ -67,7 +68,7 @@
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00077}00077\ \ \ free(rb);\ \ }
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00078}00078\ \}}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00079}00079\ }
-\DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00087}\mbox{\hyperlink{ring__buf_8c_a9cd2d306710b8fd1f3f78f068ff411dd}{00087}}\ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{ring__buf_8c_a9cd2d306710b8fd1f3f78f068ff411dd}{ring\_buf\_push}}(\mbox{\hyperlink{structring__buf}{ring\_buf\_t}}\ *rb,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{structring__slot__hdr__t}{ring\_slot\_hdr\_t}}\ *hdr,\ \textcolor{keyword}{const}\ uint8\_t\ *payload)}
+\DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00087}\mbox{\hyperlink{ring__buf_8c_a9cd2d306710b8fd1f3f78f068ff411dd}{00087}}\ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{ring__buf_8c_a9cd2d306710b8fd1f3f78f068ff411dd}{ring\_buf\_push}}(ring\_buf\_t\ *rb,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{structring__slot__hdr__t}{ring\_slot\_hdr\_t}}\ *hdr,\ \textcolor{keyword}{const}\ uint8\_t\ *payload)}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00088}00088\ \{}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00089}00089\ \ \ \textcolor{keywordflow}{if}\ (!rb\ ||\ !hdr\ ||\ !payload)\ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00090}00090\ \ \ \textcolor{keywordtype}{bool}\ ok=\textcolor{keyword}{false};}
@@ -86,7 +87,8 @@
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00103}00103\ \ \ \textcolor{keywordflow}{return}\ ok;}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00104}00104\ \}}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00105}00105\ }
-\DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00114}\mbox{\hyperlink{ring__buf_8c_a2a3250aca112d5e89b21931945374e9d}{00114}}\ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{ring__buf_8c_a2a3250aca112d5e89b21931945374e9d}{ring\_buf\_pop}}(\mbox{\hyperlink{structring__buf}{ring\_buf\_t}}\ *rb,\ \mbox{\hyperlink{structring__slot__hdr__t}{ring\_slot\_hdr\_t}}\ *hdr,\ uint8\_t\ *payload)}
+\DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00113}00113\ }
+\DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00114}\mbox{\hyperlink{ring__buf_8c_a2a3250aca112d5e89b21931945374e9d}{00114}}\ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{ring__buf_8c_a2a3250aca112d5e89b21931945374e9d}{ring\_buf\_pop}}(ring\_buf\_t\ *rb,\ \mbox{\hyperlink{structring__slot__hdr__t}{ring\_slot\_hdr\_t}}\ *hdr,\ uint8\_t\ *payload)}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00115}00115\ \{}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00116}00116\ \ \ \textcolor{keywordflow}{if}\ (!rb\ ||\ !hdr\ ||\ !payload)\ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00117}00117\ \ \ \textcolor{keywordtype}{bool}\ ok=\textcolor{keyword}{false};}
@@ -104,7 +106,7 @@
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00129}00129\ \ \ \textcolor{keywordflow}{return}\ ok;}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00130}00130\ \}}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00131}00131\ }
-\DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00137}\mbox{\hyperlink{ring__buf_8c_ab94ddb9b9132e515bb238f5ecf142390}{00137}}\ uint32\_t\ \mbox{\hyperlink{ring__buf_8c_ab94ddb9b9132e515bb238f5ecf142390}{ring\_buf\_size}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{structring__buf}{ring\_buf\_t}}\ *rb)}
+\DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00137}\mbox{\hyperlink{ring__buf_8c_ab94ddb9b9132e515bb238f5ecf142390}{00137}}\ uint32\_t\ \mbox{\hyperlink{ring__buf_8c_ab94ddb9b9132e515bb238f5ecf142390}{ring\_buf\_size}}(\textcolor{keyword}{const}\ ring\_buf\_t\ *rb)}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00138}00138\ \{}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00139}00139\ \ \ \textcolor{keywordflow}{if}\ (!rb)\ \textcolor{keywordflow}{return}\ 0;}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00140}00140\ \ \ int32\_t\ diff\ =\ (int32\_t)rb-\/>head\ -\/\ (int32\_t)rb-\/>tail;}
@@ -112,18 +114,18 @@
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00142}00142\ \ \ \textcolor{keywordflow}{return}\ (uint32\_t)diff;}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00143}00143\ \}}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00144}00144\ }
-\DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00150}\mbox{\hyperlink{ring__buf_8c_ad6404e293895d958da7da1fc4ea1b071}{00150}}\ uint32\_t\ \mbox{\hyperlink{ring__buf_8c_ad6404e293895d958da7da1fc4ea1b071}{ring\_buf\_cap}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{structring__buf}{ring\_buf\_t}}\ *rb)}
+\DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00150}\mbox{\hyperlink{ring__buf_8c_ad6404e293895d958da7da1fc4ea1b071}{00150}}\ uint32\_t\ \mbox{\hyperlink{ring__buf_8c_ad6404e293895d958da7da1fc4ea1b071}{ring\_buf\_cap}}(\textcolor{keyword}{const}\ ring\_buf\_t\ *rb)}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00151}00151\ \{}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00152}00152\ \ \ \textcolor{keywordflow}{return}\ rb\ ?\ rb-\/>cap\ :\ 0;}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00153}00153\ \}}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00154}00154\ }
-\DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00160}\mbox{\hyperlink{ring__buf_8c_ae90410ce05cf9ff498ebeb016d117c77}{00160}}\ uint32\_t\ \mbox{\hyperlink{ring__buf_8c_ae90410ce05cf9ff498ebeb016d117c77}{ring\_buf\_free}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{structring__buf}{ring\_buf\_t}}\ *rb)}
+\DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00160}\mbox{\hyperlink{ring__buf_8c_ae90410ce05cf9ff498ebeb016d117c77}{00160}}\ uint32\_t\ \mbox{\hyperlink{ring__buf_8c_ae90410ce05cf9ff498ebeb016d117c77}{ring\_buf\_free}}(\textcolor{keyword}{const}\ ring\_buf\_t\ *rb)}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00161}00161\ \{}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00162}00162\ \ \ \ \ \textcolor{keywordflow}{if}\ (!rb)\ \textcolor{keywordflow}{return}\ 0;}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00163}00163\ \ \ \ \ \textcolor{keywordflow}{return}\ rb-\/>cap\ -\/\ \mbox{\hyperlink{ring__buf_8c_ab94ddb9b9132e515bb238f5ecf142390}{ring\_buf\_size}}(rb)\ -\/\ 1;}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00164}00164\ \}}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00165}00165\ }
-\DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00170}\mbox{\hyperlink{ring__buf_8c_aefee112a250e3d0a618e357e1061a9fd}{00170}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{ring__buf_8c_aefee112a250e3d0a618e357e1061a9fd}{ring\_buf\_reset}}(\mbox{\hyperlink{structring__buf}{ring\_buf\_t}}\ *rb)}
+\DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00170}\mbox{\hyperlink{ring__buf_8c_aefee112a250e3d0a618e357e1061a9fd}{00170}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{ring__buf_8c_aefee112a250e3d0a618e357e1061a9fd}{ring\_buf\_reset}}(ring\_buf\_t\ *rb)}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00171}00171\ \{}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00172}00172\ \ \ \ \ \textcolor{keywordflow}{if}\ (!rb)\ \textcolor{keywordflow}{return};}
 \DoxyCodeLine{\Hypertarget{ring__buf_8c_source_l00173}00173\ }

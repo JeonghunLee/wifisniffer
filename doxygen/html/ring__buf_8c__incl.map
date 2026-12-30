@@ -1,21 +1,21 @@
 <map id="components/wifi_sniffer/ring_buf.c" name="components/wifi_sniffer/ring_buf.c">
-<area shape="rect" id="Node000001" title="Mutex&#45;protected ring buffer implementation used by the Wi&#45;Fi sniffer pipeline." alt="" coords="375,5,552,45"/>
-<area shape="rect" id="Node000002" href="$ring__buf_8h_source.html" title=" " alt="" coords="99,93,185,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="387,48,199,93,198,88,386,43"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="209,93,280,119"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="412,48,291,91,289,86,410,43"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="304,93,455,119"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="445,48,404,86,400,82,441,44"/>
-<area shape="rect" id="Node000008" title=" " alt="" coords="479,93,616,119"/>
-<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="485,44,527,82,523,86,482,48"/>
-<area shape="rect" id="Node000009" title=" " alt="" coords="641,93,774,119"/>
-<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="523,43,659,86,658,92,521,48"/>
-<area shape="rect" id="Node000010" title=" " alt="" coords="799,93,883,119"/>
-<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="553,42,785,90,784,96,551,48"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="5,167,76,192"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="127,121,70,161,67,156,124,116"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="101,167,183,192"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="145,119,145,153,139,153,139,119"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="208,167,289,192"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="161,116,221,157,218,161,158,121"/>
+<area shape="rect" id="Node000001" title="Mutex&#45;protected ring buffer implementation used by the Wi&#45;Fi sniffer pipeline." alt="" coords="372,5,549,50"/>
+<area shape="rect" id="Node000002" href="$ring__buf_8h_source.html" title=" " alt="" coords="98,98,183,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="374,53,199,98,197,93,377,49"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="207,98,277,126"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="400,52,292,95,290,90,405,50"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="301,98,452,126"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="441,49,402,89,399,85,436,52"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="476,98,613,126"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="483,48,523,87,517,86,482,53"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="637,98,769,126"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="525,48,653,92,647,93,525,53"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="794,98,877,126"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="549,45,781,97,776,98,549,50"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,174,76,201"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="125,126,72,167,69,162,120,127"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="100,174,181,201"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="142,124,143,159,138,157,139,128"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="206,174,286,201"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="160,124,218,164,212,165,159,129"/>
 </map>
